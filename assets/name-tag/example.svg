@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example sheet of name tags</title><desc id="desc">An illustration of a printed sheet with name tags arranged on it, dashed cut lines between them, and one tag showing a large name in the middle.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="230" y="40" width="500" height="520" fill="#ffffff" stroke="#c8ccd2"/>
+<g fill="#ffffff" stroke="#8a939e" stroke-width="2" stroke-dasharray="8 6">
+<rect x="260" y="70" width="200" height="140"/>
+<rect x="500" y="70" width="200" height="140"/>
+<rect x="260" y="240" width="200" height="140"/>
+<rect x="500" y="240" width="200" height="140"/>
+<rect x="260" y="410" width="200" height="120"/>
+<rect x="500" y="410" width="200" height="120"/>
+</g>
+<rect x="260" y="70" width="200" height="26" fill="#20548f"/>
+<g font-family="sans-serif" text-anchor="middle">
+<text x="360" y="160" font-size="30" fill="#22262b" font-weight="bold">Your Name</text>
+<text x="360" y="118" font-size="14" fill="#7a828c">organization</text>
+<text x="360" y="192" font-size="14" fill="#7a828c">role</text>
+<text x="600" y="150" font-size="22" fill="#9aa2ac">Name</text>
+<text x="360" y="320" font-size="22" fill="#9aa2ac">Name</text>
+<text x="600" y="320" font-size="22" fill="#9aa2ac">Name</text>
+<text x="360" y="480" font-size="22" fill="#9aa2ac">Name</text>
+<text x="600" y="480" font-size="22" fill="#9aa2ac">Name</text>
+</g>
+</svg>
