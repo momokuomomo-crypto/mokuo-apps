@@ -87,6 +87,427 @@
           "photo_alt": "The same made-up mountain photo"
         }
       }
+    },
+    {
+      "site_status": "ready",
+      "slug": "qr-batch",
+      "store_url": "https://apps.microsoft.com/detail/9N0MK4ZW6B9N?cid=web_qr-batch",
+      "translations": {
+        "en": {
+          "name": "QR Code Batch Generator",
+          "name_status": "proposed-not-reserved",
+          "card_text": "Paste a list, get a QR code for every line, and print them on a label sheet. Nothing leaves your PC.",
+          "eyebrow": "For QR code labels on Windows",
+          "heading": "Turn a plain list into a sheet of QR codes.",
+          "lead": "Paste a list — one item per line — and this app makes a QR code for each line and lays them out on a label sheet, ready to print. Everything runs on your PC. Nothing is uploaded.",
+          "points": [
+            "One QR code for each line of your list",
+            "Label-sheet layouts for printing (A4)",
+            "See a preview of every code before you print",
+            "Works offline — no account, nothing uploaded"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "When you label equipment, shelves, or stock, you may need dozens of QR codes at once. Making them one by one is slow, and free online generators ask you to paste your item lists into a website you do not control.",
+          "before_after_heading": "What changes",
+          "before_after_text": "You start with a plain list of items. You finish with a printed label sheet — one QR code per item, each labelled with its text so you can match them up.",
+          "before_title": "BEFORE — A list on paper or in a file",
+          "after_title": "AFTER — Made by this app",
+          "comparison": [
+            {
+              "label": "QR codes",
+              "before": "None yet",
+              "after": "One for every line"
+            },
+            {
+              "label": "Layout",
+              "before": "Arranged by hand",
+              "after": "Fitted to the label sheet"
+            },
+            {
+              "label": "Your item list",
+              "before": "Pasted into a website",
+              "after": "Stays on your PC"
+            }
+          ],
+          "comparison_note": "The picture is an illustration. The codes on your sheet are made from your own list, and each one is printed with its text underneath.",
+          "photo_alt": "An illustrated label sheet filled with QR codes",
+          "steps_heading": "Three simple steps",
+          "steps": [
+            {
+              "title": "Paste your list",
+              "text": "Type or paste one item per line — an item code, a name, or a web address. The app counts the items as you go."
+            },
+            {
+              "title": "Check the preview",
+              "text": "Choose the code size, the error-correction level, and your label sheet. Every code is shown with its text, so you can check the match before printing."
+            },
+            {
+              "title": "Print the sheet",
+              "text": "Print the position-check page first and lay it over your label sheet. If the frames are off, type the shift into the app and print the real sheet."
+            }
+          ],
+          "screen_heading": "The real app screen",
+          "screen_text": "The real screen, with a made-up list of equipment items. The app screen is in Japanese; the list on the left becomes the codes on the right.",
+          "screen_alt": "The app showing a pasted list of items and a preview of QR codes laid out for a label sheet",
+          "limits_heading": "Please know the limits",
+          "limits": [
+            "The app screen is in Japanese.",
+            "It only makes QR codes. There is no scanning or reading feature, and it does not make barcodes.",
+            "Each line of text becomes one code. A line that is too long may not fit into a QR code.",
+            "You need your own printer and label sheets. Print position differs by printer, so use the position-check page and a test print first."
+          ],
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "seo_title_suffix": "Make QR codes in bulk and print them on labels",
+          "seo_description": "Paste a list and make a QR code for every line, laid out on an A4 label sheet for printing. Runs entirely on your PC — nothing is uploaded.",
+          "assets": {
+            "screenshot": "assets/qr-batch/screenshot.png",
+            "example_photo": "assets/qr-batch/example.svg",
+            "poster": "assets/qr-batch/screenshot.png"
+          }
+        }
+      }
+    },
+    {
+      "site_status": "ready",
+      "slug": "barcode-batch",
+      "store_url": "https://apps.microsoft.com/detail/9NJM5BVHQW05?cid=web_barcode-batch",
+      "translations": {
+        "en": {
+          "name": "Barcode Batch Generator (JAN & Code 128)",
+          "name_status": "site-display-name (store listing is Japanese only)",
+          "card_text": "Turn a CSV of product codes into JAN or Code 128 barcode labels on A4 sheets. Your list stays on your PC.",
+          "eyebrow": "For barcode labels on Windows",
+          "heading": "Barcode labels for a whole product list, from one CSV file.",
+          "lead": "Drop in a CSV with a code column and this app builds JAN-13, JAN-8, or Code 128 barcodes and lays them out on A4 label sheets for printing. Your product list never leaves your PC.",
+          "points": [
+            "JAN-13, JAN-8, and Code 128 barcodes",
+            "Check digits added and checked for you",
+            "A4 label sheets: 12, 24, 44, or 65 labels",
+            "Start printing part-way down a half-used sheet"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "Shops and stockrooms need barcode labels for many products at once. Typing codes into a generator one at a time takes ages, check digits are easy to get wrong, and uploading a product list to a website means handing it to someone else.",
+          "before_after_heading": "What changes",
+          "before_after_text": "You start with a spreadsheet of products. You finish with a label sheet where every row has become a barcode, with the name and price printed under it.",
+          "before_title": "BEFORE — A product list in a CSV file",
+          "after_title": "AFTER — Made by this app",
+          "comparison": [
+            {
+              "label": "Barcodes",
+              "before": "Typed in one by one",
+              "after": "Built from the whole CSV"
+            },
+            {
+              "label": "JAN check digit",
+              "before": "Worked out by hand",
+              "after": "Added and verified for you"
+            },
+            {
+              "label": "Product list",
+              "before": "Uploaded to a website",
+              "after": "Stays on your PC"
+            }
+          ],
+          "comparison_note": "The picture is an illustration of a label sheet. Your sheet is made from your own CSV file.",
+          "photo_alt": "An illustrated A4 label sheet with barcode labels",
+          "steps_heading": "Three simple steps",
+          "steps": [
+            {
+              "title": "Drop in your CSV",
+              "text": "Drag the file onto the app. It reads .csv, .tsv, and .txt files, works out the text encoding by itself (including Shift_JIS), and matches the code, name, and price columns from the headings. You can change the matching on screen."
+            },
+            {
+              "title": "Pick the label sheet",
+              "text": "Choose an A4 sheet with 12, 24, 44, or 65 labels. If the sheet is half used, set the start position so printing begins on the first empty label. You can also print several copies of the same code."
+            },
+            {
+              "title": "Print the labels",
+              "text": "Print the laid-out sheet and stick the labels on your products. Your original CSV file is not changed."
+            }
+          ],
+          "screen_heading": "The real app screen",
+          "screen_text": "The real first screen, before a file is dropped in. The app screen is in Japanese.",
+          "screen_alt": "The app's start screen, asking you to drop in a CSV file to make barcodes",
+          "limits_heading": "Please know the limits",
+          "limits": [
+            "The app screen is in Japanese.",
+            "Only JAN-13, JAN-8, and Code 128. It does not make QR codes or other barcode types.",
+            "Label layouts are A4 sheets with 12, 24, 44, or 65 labels. Other sheet sizes are not supported.",
+            "Codes must come from a CSV, TSV, or text file. The app does not connect to a shop system or an inventory service."
+          ],
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "seo_title_suffix": "Make JAN and Code 128 barcode labels from CSV",
+          "seo_description": "Drop in a CSV and build JAN-13, JAN-8, or Code 128 barcodes laid out on A4 label sheets. Check digits are added for you, and your product list stays on your PC.",
+          "assets": {
+            "screenshot": "assets/barcode-batch/screenshot.png",
+            "example_photo": "assets/barcode-batch/example.svg",
+            "poster": "assets/barcode-batch/screenshot.png"
+          }
+        }
+      }
+    },
+    {
+      "site_status": "ready",
+      "slug": "address-label",
+      "store_url": "https://apps.microsoft.com/detail/9PGDC0456K6K?cid=web_address-label",
+      "translations": {
+        "en": {
+          "name": "Address Label Printer (Japanese Addresses)",
+          "name_status": "site-display-name (store listing is Japanese only)",
+          "card_text": "Lay out a CSV address book onto A4 label sheets for printing. Made for Japanese addresses; your list stays on your PC.",
+          "eyebrow": "For mailing labels on Windows — Japanese addresses",
+          "heading": "Turn your address book CSV into printed mailing labels.",
+          "lead": "Drop in a CSV of names and addresses and this app lays them out on A4 label sheets, ready to print — for New Year cards, invitations, and club or neighbourhood mailings. Your address book never leaves your PC.",
+          "points": [
+            "Reads your address CSV — columns matched automatically",
+            "Postal codes tidied into the 123-4567 form",
+            "A4 label sheets: 12, 18, 24, 44, or 65 labels",
+            "Start part-way down a half-used sheet"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "Addressing many envelopes by hand is slow, and copying addresses into label software one at a time is tedious. An address book is also personal information — the kind of file you do not want to upload to a website just to print labels.",
+          "before_after_heading": "What changes",
+          "before_after_text": "You start with an address book in a spreadsheet. You finish with a printed label sheet, one label per person, ready to stick on envelopes.",
+          "before_title": "BEFORE — An address book in a CSV file",
+          "after_title": "AFTER — Made by this app",
+          "comparison": [
+            {
+              "label": "Labels",
+              "before": "Written or copied one by one",
+              "after": "Laid out from the whole CSV"
+            },
+            {
+              "label": "Postal codes",
+              "before": "Mixed formats",
+              "after": "Shown as 123-4567"
+            },
+            {
+              "label": "Address book",
+              "before": "Uploaded to a website",
+              "after": "Stays on your PC"
+            }
+          ],
+          "comparison_note": "The picture is an illustration. Names and addresses are drawn as plain bars — your sheet is made from your own CSV file.",
+          "photo_alt": "An illustrated A4 sheet of mailing labels with the details drawn as plain bars",
+          "steps_heading": "Three simple steps",
+          "steps": [
+            {
+              "title": "Drop in your CSV",
+              "text": "Drag the file onto the app. It works out the text encoding by itself (including Shift_JIS) and matches the name, postal code, and address columns from the headings. You can change the matching on screen. Building names (address line 2) are printed after the address."
+            },
+            {
+              "title": "Pick the sheet and the start position",
+              "text": "Choose an A4 label sheet with 12, 18, 24, 44, or 65 labels. If the sheet is half used, set the start position so printing begins on the first empty label."
+            },
+            {
+              "title": "Print, or save as PDF",
+              "text": "Print from the browser's print screen, or save the same layout as a PDF there. Your original CSV file is not changed."
+            }
+          ],
+          "screen_heading": "The real app screen",
+          "screen_text": "The real first screen, before a file is dropped in. The app screen is in Japanese.",
+          "screen_alt": "The app's start screen, asking you to drop in an address book CSV file",
+          "limits_heading": "Please know the limits",
+          "limits": [
+            "Made for Japanese addresses and Japanese postal codes. The app screen is in Japanese.",
+            "Label layouts are A4 sheets with 12, 18, 24, 44, or 65 labels. Other sizes are not supported.",
+            "It prints labels only. It does not print directly onto envelopes or postcards, and it does not send any mail.",
+            "The app does not check that an address is real or deliverable. For a big mailing, check the printed sheet against your CSV first."
+          ],
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "seo_title_suffix": "Print Japanese mailing labels from a CSV address book",
+          "seo_description": "Drop in a CSV address book and lay it out on A4 label sheets for printing. Postal codes are tidied automatically, and your address book stays on your PC.",
+          "assets": {
+            "screenshot": "assets/address-label/screenshot.png",
+            "example_photo": "assets/address-label/example.svg",
+            "poster": "assets/address-label/screenshot.png"
+          }
+        }
+      }
+    },
+    {
+      "site_status": "ready",
+      "slug": "square-photo",
+      "store_url": "https://apps.microsoft.com/detail/9NTQWFQK8C3B?cid=web_square-photo",
+      "translations": {
+        "en": {
+          "name": "Square Product Photos - White Padding",
+          "name_status": "live",
+          "card_text": "Make product photos square with white padding instead of cropping, and save them together into another folder. Your photos never leave your PC.",
+          "eyebrow": "For product photos on Windows",
+          "heading": "Make product photos square — without cutting anything off.",
+          "lead": "Many selling sites want square pictures, but product photos come in all shapes. This app places each whole photo in the middle of a square and fills the rest with white, then saves the results together into another folder. Your photos never leave your PC.",
+          "points": [
+            "The whole photo is kept — nothing is cropped",
+            "Up to 200 photos at once, 50 MB each",
+            "Sizes: keep the longer side, or 800 / 1080 / 1600 / 2000 px",
+            "Originals are never changed or overwritten"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "A marketplace asks for square images, but your photos are wide, tall, and mixed. Cropping to a square can cut off the edges of the product, and fixing photos one by one in an editor takes a long time when you have many to list.",
+          "before_after_heading": "What changes",
+          "before_after_text": "The photo itself is not cut and not stretched. It is placed in the centre of a square at its original shape, and the empty space above and below (or at the sides) becomes white padding.",
+          "before_title": "BEFORE — A wide product photo",
+          "after_title": "AFTER — Saved by this app",
+          "comparison": [
+            {
+              "label": "Shape",
+              "before": "Wide, tall, mixed",
+              "after": "Square (1:1)"
+            },
+            {
+              "label": "Product edges",
+              "before": "Cut off when cropped",
+              "after": "Kept — padding added instead"
+            },
+            {
+              "label": "Background inside the photo",
+              "before": "As photographed",
+              "after": "As photographed — not whitened"
+            }
+          ],
+          "comparison_note": "The picture is an illustration of a made-up product photo. Saved photos also drop the location and other metadata the originals carried.",
+          "photo_alt": "An illustrated wide product photo placed in a square with white padding",
+          "steps_heading": "Three simple steps",
+          "steps": [
+            {
+              "title": "Choose your photos",
+              "text": "Pick several photos at once, or drag and drop them. JPEG, PNG, and WebP, up to 200 photos, 50 MB each."
+            },
+            {
+              "title": "Pick a size and padding",
+              "text": "Choose the square size (keep the longer side, or 800, 1080, 1600, or 2000 px), the padding (0, 4, or 8%), and the format (JPEG or PNG)."
+            },
+            {
+              "title": "Choose a folder and save",
+              "text": "The app follows each photo's saved orientation, centres it, and saves the square version into the folder you picked. If a name is already taken, it adds -2, -3 instead of overwriting."
+            }
+          ],
+          "screen_heading": "The real app screen",
+          "screen_text": "The real screen in English, with made-up product-style photos. Damaged or unsupported files are listed with the reason, and the rest still save.",
+          "screen_alt": "The app in English showing product photos ready to be saved as square images",
+          "limits_heading": "Please know the limits",
+          "limits": [
+            "It does not remove or whiten backgrounds. The background inside each photo stays as it is.",
+            "It does not crop, rotate by hand, adjust brightness, or add text.",
+            "HEIC, RAW, and video files are not supported.",
+            "With a fixed size, small photos are enlarged to that size, and enlarging does not make them sharper.",
+            "It cannot promise the results fit a particular marketplace's rules. Please check the size and file limits where you list your items."
+          ],
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "seo_title_suffix": "Make product photos square with white padding",
+          "seo_description": "Make product photos square with white padding instead of cropping, in batches of up to 200. Originals are never changed, and your photos never leave your PC.",
+          "assets": {
+            "screenshot": "assets/square-photo/screenshot.png",
+            "example_photo": "assets/square-photo/example.svg",
+            "poster": "assets/square-photo/screenshot.png"
+          }
+        }
+      }
+    },
+    {
+      "site_status": "ready",
+      "slug": "invoice-pdf",
+      "store_url": "https://apps.microsoft.com/detail/9NT36BBDT774?cid=web_invoice-pdf",
+      "translations": {
+        "en": {
+          "name": "Invoice & Receipt PDF (Japanese)",
+          "name_status": "site-display-name (store listing is Japanese only)",
+          "card_text": "Type the items and save a finished Japanese invoice or receipt as an A4 PDF. No account; nothing leaves your PC.",
+          "eyebrow": "For invoices and receipts on Windows — Japan",
+          "heading": "Fill in the lines, save a finished invoice or receipt as PDF.",
+          "lead": "A one-screen tool for freelancers and small businesses in Japan who send a few invoices or receipts a month. Type the items, watch the totals at the bottom, and save an A4 PDF. No account, and nothing you type is sent anywhere.",
+          "points": [
+            "Invoices and receipts in one screen",
+            "Totals and tax added up as you type (10% / 8% reduced / non-taxable)",
+            "Receipts also show the amount in formal kanji characters",
+            "Your company details and your draft are saved on this PC only"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "If you only send a few invoices a month, a full accounting service is more than you need — but building each invoice in a spreadsheet means re-typing your company details and working out the tax by hand, every single time.",
+          "before_after_heading": "What changes",
+          "before_after_text": "You start with the details of one job. You finish with a tidy A4 PDF — an invoice or a receipt — with the totals worked out and your company information already on it.",
+          "before_title": "BEFORE — Details in notes and a spreadsheet",
+          "after_title": "AFTER — Saved by this app",
+          "comparison": [
+            {
+              "label": "Totals",
+              "before": "Worked out by hand",
+              "after": "Added up as you type"
+            },
+            {
+              "label": "Company details",
+              "before": "Typed again every time",
+              "after": "Saved on your PC and filled in"
+            },
+            {
+              "label": "Finished document",
+              "before": "A spreadsheet file",
+              "after": "An A4 PDF, ready to send"
+            }
+          ],
+          "comparison_note": "The picture is an illustration. Amounts and wording are drawn as plain bars — your PDF is made from what you type.",
+          "photo_alt": "An illustrated A4 invoice with item lines and a total, drawn with plain bars instead of real details",
+          "steps_heading": "Three simple steps",
+          "steps": [
+            {
+              "title": "Choose invoice or receipt",
+              "text": "Switch at the top, then add the customer's name and the issue date. Your own company details are already filled in from last time."
+            },
+            {
+              "title": "Add the item lines",
+              "text": "Type the item name, quantity, unit, price, and tax rate (10%, 8% reduced, or non-taxable), up to 200 lines. The totals stay on screen at the bottom. Long documents flow onto extra A4 pages by themselves."
+            },
+            {
+              "title": "Save the PDF",
+              "text": "Press the save button and choose a folder. The PDF is created as a new file — if the name is taken, a number is added instead of overwriting."
+            }
+          ],
+          "screen_heading": "The real app screen",
+          "screen_text": "The real screen with a made-up sample company and sample items. The app screen is in Japanese.",
+          "screen_alt": "The app showing an invoice being filled in, with item lines and the total at the bottom",
+          "limits_heading": "Please know the limits",
+          "limits": [
+            "The app screen and the documents it makes are in Japanese, and the tax handling follows Japanese rules. It is a tool for invoices and receipts used in Japan.",
+            "The saved PDF pages are images. Text in them cannot be selected, searched, or copied.",
+            "It is not built for Japan's electronic bookkeeping law, and it does not make tax decisions for you. Whether a rate applies, whether a stamp is needed, and similar questions are yours to check. An invoice registration number is checked for format only, not for whether it really exists.",
+            "One document at a time. There are no customer lists, no history of past documents, no estimates or delivery notes, no cloud sync, and no email sending."
+          ],
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "seo_title_suffix": "Make Japanese invoices and receipts as PDF",
+          "seo_description": "A one-screen tool for freelancers in Japan: type the items and save a finished invoice or receipt as an A4 PDF. Totals and tax are added up as you type; nothing leaves your PC.",
+          "assets": {
+            "screenshot": "assets/invoice-pdf/screenshot.png",
+            "example_photo": "assets/invoice-pdf/example.svg",
+            "poster": "assets/invoice-pdf/screenshot.png"
+          }
+        }
+      }
     }
   ],
   "base_url": "https://momokuomomo-crypto.github.io/mokuo-apps",
