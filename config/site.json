@@ -1,0 +1,124 @@
+{
+  "apps": [
+    {
+      "site_status": "ready",
+      "slug": "exif-remover",
+      "store_url": "https://apps.microsoft.com/detail/9P17DMGV43GN?cid=web_exif-remover",
+      "translations": {
+        "en": {
+          "after_title": "AFTER — Removed by this app",
+          "assets": {
+            "poster": "assets/exif-remover/poster-en.png",
+            "screenshot": "assets/exif-remover/screenshot-en.png",
+            "video": "assets/exif-remover/demo-en.mp4",
+            "example_photo": "assets/exif-remover/example-photo.svg"
+          },
+          "before_after_heading": "What others could see — and what this app removes",
+          "before_title": "BEFORE — What others could see",
+          "card_text": "Remove location, date, and camera details from JPEG photos before you share them. Nothing is uploaded.",
+          "eyebrow": "For JPEG photos on Windows",
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "heading": "Take the location out before you share the photo.",
+          "lead": "See what is hidden in your JPEG photos, then save new copies without the APP1 section that holds EXIF and XMP. Your files are not uploaded.",
+          "limits": [
+            "JPEG files only (.jpg / .jpeg). PNG and other formats are not supported.",
+            "The app removes the APP1 section (EXIF / XMP). Information written elsewhere, such as a comment section or a maker-specific area, may remain.",
+            "If a photo’s orientation was set in EXIF, it may appear rotated after removal.",
+            "Anything visible in the picture itself — a sign, a landmark, or a face — is still visible.",
+            "This app does not guarantee that all information is removed, or that the result meets the rules of wherever you send it."
+          ],
+          "limits_heading": "Please know the limits",
+          "name": "Photo Location & EXIF Remover",
+          "name_status": "live",
+          "points": [
+            "One button starts the whole list",
+            "Works on your PC, including offline",
+            "Up to 100 JPEG files at once",
+            "Your original files are not changed"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "A photo can look ordinary and still carry extra information inside the file: where it was taken, when it was taken, and which camera was used. It is not public just because it is in the file — but if you send that file to social media, a marketplace, or another person, they may be able to see more than you meant to share.",
+          "screen_alt": "The app showing one JPEG file with location data, date and time, and camera details found",
+          "screen_heading": "The real app screen",
+          "screen_text": "This example uses made-up photo details. The red label shows that location data was found before anything is removed.",
+          "seo_description": "Remove EXIF data such as GPS location, date and time, and camera details from JPEG photos in batches. Files stay on your PC and originals are not changed.",
+          "seo_title_suffix": "Remove GPS and EXIF from JPEG photos",
+          "steps": [
+            {
+              "text": "Drag and drop the photos, or click to choose them. You can add up to 100 files, 50 MB each.",
+              "title": "Drop in your JPEGs"
+            },
+            {
+              "text": "The app shows whether location is present, along with the date, time, and camera when they are available.",
+              "title": "Check what was found"
+            },
+            {
+              "title": "Press one button",
+              "text": "Click “Remove EXIF and save all” once to start the whole list. Windows then asks where to save each new copy, with “_EXIF-removed” already added to its name."
+            }
+          ],
+          "steps_heading": "Three simple steps",
+          "video_heading": "Watch the short demo",
+          "video_text": "The whole job, from checking the photos to saving separate copies.",
+          "before_after_text": "This is the important part. The picture data is not re-compressed; what changes is the APP1 section inside the new copy.",
+          "comparison": [
+            {
+              "label": "Location (GPS)",
+              "before": "Found",
+              "after": "Removed"
+            },
+            {
+              "label": "Date and time",
+              "before": "Found",
+              "after": "Removed"
+            },
+            {
+              "label": "Camera",
+              "before": "Found",
+              "after": "Removed"
+            }
+          ],
+          "comparison_note": "Example with made-up details. The original file stays unchanged, and the result is saved as a separate copy. Information outside APP1 may remain; see the limits below.",
+          "photo_alt": "The same made-up mountain photo"
+        }
+      }
+    }
+  ],
+  "base_url": "https://momokuomomo-crypto.github.io/mokuo-apps",
+  "default_language": "en",
+  "languages": {
+    "en": {
+      "home": {
+        "apps_heading": "Apps",
+        "description": "Simple Windows tools for everyday file jobs, explained in plain language with real screens and honest limits.",
+        "eyebrow": "Simple tools for Windows",
+        "heading": "Small jobs, made easier.",
+        "lead": "Each app does one clear job. See the real screen, follow three simple steps, and check what it cannot do before you buy.",
+        "title": "mokuo apps — Simple Windows tools"
+      },
+      "html_lang": "en",
+      "label": "English",
+      "ui": {
+        "apps": "Apps",
+        "footer": "Small Windows tools for everyday file jobs.",
+        "home": "Home",
+        "language": "Language",
+        "see_app": "See how it works",
+        "skip": "Skip to content",
+        "store_button": "Get it on Microsoft Store",
+        "store_note": "The current price and any free trial are shown in Microsoft Store."
+      }
+    }
+  },
+  "planned_languages": [
+    "ko",
+    "es",
+    "zh-Hans"
+  ],
+  "site_name": "mokuo apps"
+}
