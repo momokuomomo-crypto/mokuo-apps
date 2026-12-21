@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example check-in list</title><desc id="desc">An illustration of a check-in list on a screen: rows of names, with a green tick next to the people who have arrived.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="180" y="60" width="600" height="440" rx="10" fill="#ffffff" stroke="#c8ccd2"/>
+<rect x="180" y="60" width="600" height="60" rx="10" fill="#175263"/>
+<g font-family="sans-serif" font-size="22" fill="#ffffff">
+<text x="215" y="99">Checked in: 3 of 38</text>
+</g>
+<g>
+<rect x="210" y="150" width="340" height="16" rx="8" fill="#9aa2ac"/>
+<circle cx="700" cy="158" r="17" fill="#2e8b57"/>
+<path d="M691 158 l7 7 l13 -14" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="210" y="215" width="300" height="16" rx="8" fill="#9aa2ac"/>
+<circle cx="700" cy="223" r="17" fill="#2e8b57"/>
+<path d="M691 223 l7 7 l13 -14" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="210" y="280" width="360" height="16" rx="8" fill="#9aa2ac"/>
+<circle cx="700" cy="288" r="17" fill="#2e8b57"/>
+<path d="M691 288 l7 7 l13 -14" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="210" y="345" width="320" height="16" rx="8" fill="#c9ced4"/>
+<circle cx="700" cy="353" r="17" fill="#ffffff" stroke="#c9ced4" stroke-width="3"/>
+<rect x="210" y="410" width="290" height="16" rx="8" fill="#c9ced4"/>
+<circle cx="700" cy="418" r="17" fill="#ffffff" stroke="#c9ced4" stroke-width="3"/>
+</g>
+<g fill="#7a828c" font-family="sans-serif" font-size="17">
+<text x="480" y="545" text-anchor="middle">who is in, and who is not yet — on one screen (illustration)</text>
+</g>
+</svg>
