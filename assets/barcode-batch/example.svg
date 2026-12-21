@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example barcode label sheet</title><desc id="desc">An illustration of a printed A4 label sheet with barcode labels made from a CSV product list.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="230" y="30" width="500" height="540" rx="6" fill="#ffffff" stroke="#c8ccd2"/>
+<g>
+<rect x="265" y="60" width="190" height="110" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="505" y="60" width="190" height="110" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="265" y="195" width="190" height="110" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="505" y="195" width="190" height="110" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="265" y="330" width="190" height="110" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="505" y="330" width="190" height="110" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="265" y="465" width="190" height="80" rx="4" fill="none" stroke="#dfe3e8"/>
+<rect x="505" y="465" width="190" height="80" rx="4" fill="none" stroke="#dfe3e8"/>
+</g>
+<g fill="#111">
+<path d="M285 82h6v52h-6zM296 82h3v52h-3zM304 82h9v52h-9zM318 82h4v52h-4zM327 82h12v52h-12zM344 82h3v52h-3zM352 82h7v52h-7zM364 82h4v52h-4zM373 82h10v52h-10zM388 82h3v52h-3zM396 82h8v52h-8zM409 82h4v52h-4zM418 82h6v52h-6z"/>
+<path d="M525 82h6v52h-6zM536 82h3v52h-3zM544 82h9v52h-9zM558 82h4v52h-4zM567 82h12v52h-12zM584 82h3v52h-3zM592 82h7v52h-7zM604 82h4v52h-4zM613 82h10v52h-10zM628 82h3v52h-3zM636 82h8v52h-8zM649 82h4v52h-4zM658 82h6v52h-6z"/>
+<path d="M285 217h6v52h-6zM296 217h3v52h-3zM304 217h9v52h-9zM318 217h4v52h-4zM327 217h12v52h-12zM344 217h3v52h-3zM352 217h7v52h-7zM364 217h4v52h-4zM373 217h10v52h-10zM388 217h3v52h-3zM396 217h8v52h-8zM409 217h4v52h-4zM418 217h6v52h-6z"/>
+<path d="M525 217h6v52h-6zM536 217h3v52h-3zM544 217h9v52h-9zM558 217h4v52h-4zM567 217h12v52h-12zM584 217h3v52h-3zM592 217h7v52h-7zM604 217h4v52h-4zM613 217h10v52h-10zM628 217h3v52h-3zM636 217h8v52h-8zM649 217h4v52h-4zM658 217h6v52h-6z"/>
+<path d="M285 352h6v52h-6zM296 352h3v52h-3zM304 352h9v52h-9zM318 352h4v52h-4zM327 352h12v52h-12zM344 352h3v52h-3zM352 352h7v52h-7zM364 352h4v52h-4zM373 352h10v52h-10zM388 352h3v52h-3zM396 352h8v52h-8zM409 352h4v52h-4zM418 352h6v52h-6z"/>
+<path d="M525 352h6v52h-6zM536 352h3v52h-3zM544 352h9v52h-9zM558 352h4v52h-4zM567 352h12v52h-12zM584 352h3v52h-3zM592 352h7v52h-7zM604 352h4v52h-4zM613 352h10v52h-10zM628 352h3v52h-3zM636 352h8v52h-8zM649 352h4v52h-4zM658 352h6v52h-6z"/>
+</g>
+<g fill="#9aa0a8"><rect x="300" y="142" width="120" height="9" rx="4"/><rect x="540" y="142" width="120" height="9" rx="4"/><rect x="300" y="277" width="120" height="9" rx="4"/><rect x="540" y="277" width="120" height="9" rx="4"/><rect x="300" y="412" width="120" height="9" rx="4"/><rect x="540" y="412" width="120" height="9" rx="4"/></g>
+</svg>
