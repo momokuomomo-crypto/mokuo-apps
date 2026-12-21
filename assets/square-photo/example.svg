@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example product photo made square</title><desc id="desc">An illustration of a wide product photo placed in the middle of a square with white padding above and below. Nothing is cut off.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="280" y="60" width="400" height="480" fill="#ffffff" stroke="#c8ccd2"/>
+<rect x="280" y="180" width="400" height="300" fill="#d9c6a5"/>
+<ellipse cx="480" cy="395" rx="150" ry="26" fill="#b39b74"/>
+<rect x="408" y="238" width="144" height="150" rx="14" fill="#f4f1ea" stroke="#b9b2a4"/>
+<path d="M552 262c34 4 52 26 50 52-2 24-20 40-46 42l-4-24c16-2 24-10 25-20 1-12-8-22-25-25z" fill="#f4f1ea" stroke="#b9b2a4"/>
+<rect x="408" y="238" width="144" height="18" rx="9" fill="#e3ded2"/>
+<g fill="#7a828c" font-family="sans-serif" font-size="17">
+<text x="480" y="118" text-anchor="middle">white padding</text>
+<text x="480" y="522" text-anchor="middle">white padding</text>
+</g>
+</svg>
