@@ -104,6 +104,15 @@ def build_app(lang, app):
     steps = "".join(
         f'<li><h3>{e(s["title"])}</h3><p>{e(s["text"])}</p></li>' for s in t["steps"]
     )
+    # The demo-video section is optional: apps without a video file omit it
+    # entirely instead of linking to a file that does not exist.
+    video_section = ""
+    if t["assets"].get("video"):
+        video_section = f'''<section><div class="wrap"><h2>{e(t["video_heading"])}</h2><p class="muted">{e(t["video_text"])}</p>
+<div class="media"><video controls preload="metadata" playsinline poster="{prefix}{e(t["assets"]["poster"])}">
+<source src="{prefix}{e(t["assets"]["video"])}" type="video/mp4">
+</video></div></div></section>
+'''
     body = f'''<div class="hero"><div class="wrap">
 <p class="eyebrow">{e(t["eyebrow"])}</p>
 <p class="product-name">{e(t["name"])}</p>
@@ -127,11 +136,7 @@ def build_app(lang, app):
 <p class="muted narrow">{e(t["screen_text"])}</p>
 <div class="media"><img src="{prefix}{e(t["assets"]["screenshot"])}" alt="{e(t["screen_alt"])}" width="1366" height="768"></div>
 </div></section>
-<section><div class="wrap"><h2>{e(t["video_heading"])}</h2><p class="muted">{e(t["video_text"])}</p>
-<div class="media"><video controls preload="metadata" playsinline poster="{prefix}{e(t["assets"]["poster"])}">
-<source src="{prefix}{e(t["assets"]["video"])}" type="video/mp4">
-</video></div></div></section>
-<section><div class="wrap narrow"><div class="limits"><h2>{e(t["limits_heading"])}</h2><ul>{li(t["limits"])}</ul></div></div></section>
+{video_section}<section><div class="wrap narrow"><div class="limits"><h2>{e(t["limits_heading"])}</h2><ul>{li(t["limits"])}</ul></div></div></section>
 <section class="cta soft"><div class="wrap"><h2>{e(t["get_heading"])}</h2>
 <ol>{li(t["get_steps"])}</ol>{store}<p class="note">{e(ui["store_note"])}</p></div></section>'''
     available = [c for c in LANGUAGES if c in app["translations"]]
@@ -139,7 +144,8 @@ def build_app(lang, app):
     links = {c: f"{prefix}{c}/{app['slug']}/" for c in available}
     title = f'{t["name"]} — {t["seo_title_suffix"]} | {DATA["site_name"]}'
     return shell(lang, title, t["seo_description"], prefix, f"{lang}/{app['slug']}/", body,
-                 image_path=t["assets"]["poster"], alternates=alternates, language_links=links)
+                 image_path=t["assets"].get("poster") or t["assets"]["screenshot"],
+                 alternates=alternates, language_links=links)
 
 def main():
     # Remove only generated language folders, never config or assets.
