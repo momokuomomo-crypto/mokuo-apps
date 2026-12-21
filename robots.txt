@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://momokuomomo-crypto.github.io/mokuo-apps/sitemap.xml
