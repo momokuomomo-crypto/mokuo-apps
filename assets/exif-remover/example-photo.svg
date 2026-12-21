@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example mountain photo</title><desc id="desc">A made-up landscape used to compare the information inside a JPEG before and after.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc3e8"/><stop offset="1" stop-color="#dcebd9"/></linearGradient></defs>
+<rect width="960" height="600" fill="url(#sky)"/>
+<circle cx="790" cy="105" r="58" fill="#f4df9a"/>
+<g fill="#fff" opacity=".92"><ellipse cx="170" cy="105" rx="92" ry="30"/><ellipse cx="235" cy="90" rx="70" ry="34"/><ellipse cx="470" cy="78" rx="72" ry="24"/><ellipse cx="525" cy="68" rx="52" ry="26"/></g>
+<polygon points="0,390 230,180 430,390" fill="#315f43"/>
+<polygon points="250,390 510,145 760,390" fill="#477455"/>
+<polygon points="455,198 510,145 568,200 535,188 510,207 486,187" fill="#fff"/>
+<polygon points="610,390 800,225 960,390" fill="#38664a"/>
+<rect y="390" width="960" height="210" fill="#668d6c"/>
+<g fill="#244d38">
+<path d="M70 500l28-82 28 82zM145 535l24-70 24 70zM245 490l30-88 30 88zM350 540l24-72 24 72zM455 495l29-84 29 84zM570 540l24-70 24 70zM675 490l30-88 30 88zM790 535l24-72 24 72zM875 495l28-82 28 82z"/>
+</g>
+<g stroke="#6b4630" stroke-width="7"><path d="M98 500v24M275 490v24M484 495v24M705 490v24M903 495v24"/></g>
+</svg>
