@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example address label sheet</title><desc id="desc">An illustration of a printed A4 sheet of mailing labels. The names and addresses are shown as plain bars, not real details.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="230" y="30" width="500" height="540" rx="6" fill="#ffffff" stroke="#c8ccd2"/>
+<g fill="none" stroke="#dfe3e8">
+<rect x="260" y="55" width="205" height="115" rx="4"/><rect x="495" y="55" width="205" height="115" rx="4"/>
+<rect x="260" y="185" width="205" height="115" rx="4"/><rect x="495" y="185" width="205" height="115" rx="4"/>
+<rect x="260" y="315" width="205" height="115" rx="4"/><rect x="495" y="315" width="205" height="115" rx="4"/>
+<rect x="260" y="445" width="205" height="100" rx="4"/><rect x="495" y="445" width="205" height="100" rx="4"/>
+</g>
+<g fill="#c3c9d1">
+<rect x="278" y="72" width="52" height="12" rx="3"/><rect x="513" y="72" width="52" height="12" rx="3"/><rect x="278" y="202" width="52" height="12" rx="3"/><rect x="513" y="202" width="52" height="12" rx="3"/><rect x="278" y="332" width="52" height="12" rx="3"/><rect x="513" y="332" width="52" height="12" rx="3"/><rect x="278" y="462" width="52" height="12" rx="3"/><rect x="513" y="462" width="52" height="12" rx="3"/>
+</g>
+<g fill="#9aa0a8">
+<rect x="278" y="96" width="150" height="10" rx="5"/><rect x="278" y="114" width="170" height="10" rx="5"/><rect x="278" y="132" width="90" height="10" rx="5"/>
+<rect x="513" y="96" width="150" height="10" rx="5"/><rect x="513" y="114" width="170" height="10" rx="5"/><rect x="513" y="132" width="90" height="10" rx="5"/>
+<rect x="278" y="226" width="150" height="10" rx="5"/><rect x="278" y="244" width="170" height="10" rx="5"/><rect x="278" y="262" width="90" height="10" rx="5"/>
+<rect x="513" y="226" width="150" height="10" rx="5"/><rect x="513" y="244" width="170" height="10" rx="5"/><rect x="513" y="262" width="90" height="10" rx="5"/>
+<rect x="278" y="356" width="150" height="10" rx="5"/><rect x="278" y="374" width="170" height="10" rx="5"/><rect x="278" y="392" width="90" height="10" rx="5"/>
+<rect x="513" y="356" width="150" height="10" rx="5"/><rect x="513" y="374" width="170" height="10" rx="5"/><rect x="513" y="392" width="90" height="10" rx="5"/>
+<rect x="278" y="486" width="150" height="10" rx="5"/><rect x="278" y="504" width="170" height="10" rx="5"/>
+<rect x="513" y="486" width="150" height="10" rx="5"/><rect x="513" y="504" width="170" height="10" rx="5"/>
+</g>
+<g fill="#5b636e">
+<rect x="278" y="150" width="70" height="11" rx="3"/><rect x="513" y="150" width="70" height="11" rx="3"/><rect x="278" y="280" width="70" height="11" rx="3"/><rect x="513" y="280" width="70" height="11" rx="3"/><rect x="278" y="410" width="70" height="11" rx="3"/><rect x="513" y="410" width="70" height="11" rx="3"/>
+</g>
+</svg>
