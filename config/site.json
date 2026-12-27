@@ -961,6 +961,258 @@
           "steps_heading": "Three simple steps"
         }
       }
+    },
+    {
+      "site_status": "ready",
+      "slug": "photo-mosaic",
+      "store_url": "https://apps.microsoft.com/detail/9PGW06J17254?cid=web_photo-mosaic",
+      "translations": {
+        "en": {
+          "after_title": "AFTER — Saved by this app",
+          "assets": {
+            "example_photo": "assets/photo-mosaic/example.svg",
+            "poster": "assets/photo-mosaic/screenshot.png",
+            "screenshot": "assets/photo-mosaic/screenshot.png"
+          },
+          "before_after_heading": "What changes",
+          "before_after_text": "The areas you mark are not just covered with a sticker: their pixels are replaced with a mosaic or a blur, so the original detail is not kept in the saved file.",
+          "before_title": "BEFORE — The photo as you took it",
+          "card_text": "Drag a box over faces, plates, or anything private in a photo, cover it with mosaic or blur, and save a new copy. The original is never changed.",
+          "comparison": [
+            {
+              "after": "Covered with mosaic or blur",
+              "before": "Visible",
+              "label": "A face or a license plate"
+            },
+            {
+              "after": "Unchanged — the result is a new file",
+              "before": "Your only copy",
+              "label": "Your original photo"
+            },
+            {
+              "after": "Not carried over to the saved copy",
+              "before": "In the file",
+              "label": "EXIF and location data"
+            }
+          ],
+          "comparison_note": "The picture is an illustration. You mark the areas yourself — the app does not find faces or plates for you, so check the whole photo before you save.",
+          "eyebrow": "For photos you want to share, on Windows",
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "heading": "Cover the faces and plates before you share the photo.",
+          "lead": "Open one photo, drag a box over each part you want to hide, and the pixels there are replaced with a mosaic or a blur. Save a new copy — the original is never changed, and nothing is uploaded.",
+          "limits": [
+            "It does not detect faces or license plates automatically. You mark every area yourself, and it cannot tell you if you missed one.",
+            "It does not guarantee anonymity. Clothing, background or location may still identify someone, and a weak mosaic or blur may be guessed — Strong is recommended.",
+            "One photo at a time. There is no video, no RAW or HEIC support, and no batch processing.",
+            "JPEG output is recompressed. Photos up to 50 MB, 12,000 px per side, and 40 megapixels are supported."
+          ],
+          "limits_heading": "Please know the limits",
+          "name": "Photo Mosaic & Blur",
+          "name_status": "live",
+          "photo_alt": "An illustration of a photo where a face is covered by a mosaic and a sign by a blur",
+          "points": [
+            "Up to 50 areas in one photo",
+            "Mosaic or blur, each weak, medium, or strong",
+            "Saved as a new file — the original is never overwritten",
+            "No account and no network — it works only on your PC"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "A photo you want to post or send can show more than you meant: a face, a license plate, a name on a letter. Drawing over it in a general editor can leave the original detail in the file, and uploading the photo to a website hands it to someone else.",
+          "screen_alt": "The app in English with a test-pattern photo and two marked areas, one covered with mosaic and one with blur",
+          "screen_heading": "The real app screen",
+          "screen_text": "The real screen in English. The photo is a test pattern, with two areas marked — one mosaic, one blur. The app screen is in English and Japanese, and you can switch at any time.",
+          "seo_description": "Drag a box over faces, license plates, or private details in a photo, cover them with mosaic or blur, and save a new copy. The original is never changed and nothing is uploaded.",
+          "seo_title_suffix": "Hide faces and plates in a photo with mosaic or blur",
+          "steps": [
+            {
+              "text": "Choose a JPEG, PNG or WebP photo, up to 50 MB. One photo at a time.",
+              "title": "Open one photo"
+            },
+            {
+              "text": "Pick mosaic or blur and a strength, then drag a box over each face, plate, or other part — up to 50 areas. Each area keeps the settings you chose when you added it.",
+              "title": "Drag over each area"
+            },
+            {
+              "text": "Save as PNG or JPEG with “_hidden” added to the name. If that name is taken, -2, -3 is added instead of overwriting.",
+              "title": "Save as a new file"
+            }
+          ],
+          "steps_heading": "Three simple steps"
+        }
+      }
+    },
+    {
+      "site_status": "ready",
+      "slug": "product-catalog",
+      "store_url": "https://apps.microsoft.com/detail/9NWR07LKQZZ5?cid=web_product-catalog",
+      "translations": {
+        "en": {
+          "after_title": "AFTER — Made by this app",
+          "assets": {
+            "example_photo": "assets/product-catalog/example.svg",
+            "poster": "assets/product-catalog/screenshot.png",
+            "screenshot": "assets/product-catalog/screenshot.png"
+          },
+          "before_after_heading": "What changes",
+          "before_after_text": "You start with a product list and a folder of photos. You finish with a booklet-style catalog: a page for each category, four products on a page, each with its photo, name, price, and description.",
+          "before_title": "BEFORE — A CSV list and a folder of photos",
+          "card_text": "Make a booklet-style catalog PDF by category from a product list CSV and photos. Data never leaves your PC.",
+          "comparison": [
+            {
+              "after": "Laid out by category, 4 per page",
+              "before": "Built by hand in a document",
+              "label": "Catalog pages"
+            },
+            {
+              "after": "Printed exactly as in your CSV",
+              "before": "Typed into the document again",
+              "label": "Prices"
+            },
+            {
+              "after": "Stays on your PC",
+              "before": "Uploaded to a website",
+              "label": "Your product list"
+            }
+          ],
+          "comparison_note": "The picture is an illustration of a catalog page. Your PDF is made from your own CSV and photos.",
+          "eyebrow": "For small shops and workshops, on Windows",
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "heading": "A product list and photos in, a catalog PDF out.",
+          "lead": "Choose a product CSV and your product photos, and the app makes a booklet-style catalog PDF, sorted by category — photo, name, price, and description for each product. Data never leaves your PC.",
+          "limits": [
+            "Prices are printed exactly as typed, so include your currency symbol in the CSV (for example $12.50). No tax conversion or calculation is done, and the app cannot guarantee that a price display meets any law.",
+            "There is no online-shop or stock connection, and photos are not retouched automatically.",
+            "The text in the PDF is an image, so it cannot be selected or searched.",
+            "Very long descriptions are shortened with “…” and counted as warnings."
+          ],
+          "limits_heading": "Please know the limits",
+          "name": "Product Catalog PDF Maker",
+          "name_status": "live",
+          "photo_alt": "An illustration of a catalog page with four products, each with a photo, a name, and a price",
+          "points": [
+            "Up to 200 products from one CSV file",
+            "A new page for each category, 4 products per page",
+            "A4 or Letter, portrait",
+            "Products with no photo still appear, marked “No photo”"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "A small shop that wants a catalog to hand to customers usually builds it by hand — pasting photos into a document and typing prices again, then starting over when a price changes. Online catalog tools want the product list uploaded first.",
+          "screen_alt": "The app in English showing four sample products matched with their photos, ready to save a catalog PDF",
+          "screen_heading": "The real app screen",
+          "screen_text": "The real screen in English, with a made-up list of four products. All four photos were found, and the catalog comes to 2 pages. The screen starts in Japanese when Windows is set to Japanese, and in English otherwise; you can switch at the top.",
+          "seo_description": "Make a booklet-style catalog PDF by category from a product list CSV and photos — up to 200 products, A4 or Letter. Data never leaves your PC.",
+          "seo_title_suffix": "Make a catalog PDF from a product CSV and photos",
+          "steps": [
+            {
+              "text": "The headings are Product, Price, Description, Category, Photo file. Description, category, and photo file may be empty; an empty category becomes “Other”. UTF-8 or Shift_JIS, up to 200 products and 5 MB.",
+              "title": "Choose the product CSV"
+            },
+            {
+              "text": "JPEG, PNG or WebP, up to 200 photos, 10 MB each. File names are matched to the CSV, ignoring case and folders. The screen lists any product with no photo, and any photo that matches nothing.",
+              "title": "Choose the photos together"
+            },
+            {
+              "text": "Type a catalog name, pick A4 or Letter, and save into a folder you choose. Existing files are never overwritten — -2, -3 is added.",
+              "title": "Name it and save the PDF"
+            }
+          ],
+          "steps_heading": "Three simple steps"
+        }
+      }
+    },
+    {
+      "site_status": "ready",
+      "slug": "expense-report",
+      "store_url": "https://apps.microsoft.com/detail/9PN6MMLPDR5N?cid=web_expense-report",
+      "translations": {
+        "en": {
+          "after_title": "AFTER — Saved by this app",
+          "assets": {
+            "example_photo": "assets/expense-report/example.svg",
+            "poster": "assets/expense-report/screenshot.png",
+            "screenshot": "assets/expense-report/screenshot.png"
+          },
+          "before_after_heading": "What changes",
+          "before_after_text": "Loose rows and photos become one document: the report pages — title, period, name, the table, and the total — followed by one page for each receipt photo.",
+          "before_title": "BEFORE — Rows in a spreadsheet, photos in a folder",
+          "card_text": "Put a month of expenses and receipt photos into one expense report PDF. Entry, totals, and the PDF all stay on your PC.",
+          "comparison": [
+            {
+              "after": "One PDF: report pages plus one page per receipt",
+              "before": "Assembled by hand",
+              "label": "The report"
+            },
+            {
+              "after": "Added up as you type, in the smallest unit so totals do not drift",
+              "before": "Added up again at the end",
+              "label": "The total"
+            },
+            {
+              "after": "Listed with their row numbers — the PDF waits until they are fixed",
+              "before": "Found when you submit",
+              "label": "Bad rows"
+            }
+          ],
+          "comparison_note": "The picture is an illustration of a report page and a receipt page. Your PDF is made from the rows and photos you enter.",
+          "eyebrow": "For month-end expenses, on Windows",
+          "get_heading": "How to get it",
+          "get_steps": [
+            "Open the Microsoft Store page with the button below.",
+            "Check the current price and any free trial shown there.",
+            "Install it from Microsoft Store, then open it from the Windows Start menu."
+          ],
+          "heading": "A month of expenses and receipt photos, in one PDF.",
+          "lead": "Type each expense — date, purpose, amount, who you paid — or import a CSV, attach one receipt photo per row, and save one A4 or Letter PDF: the report pages plus one page per receipt. Entry, totals, and the PDF all stay on your PC.",
+          "limits": [
+            "No tax decisions and no automatic account categories. There is no sales-tax or VAT calculation and no currency conversion, and it is not made for any tax record-keeping law.",
+            "No OCR — it does not read the text in receipts — and receipts are not checked for authenticity; photos are placed as they are.",
+            "The text in the PDF is an image, so it cannot be selected or searched.",
+            "There is no approval workflow and no connection to accounting software. The app cannot guarantee that the report meets the rules of wherever you submit it."
+          ],
+          "limits_heading": "Please know the limits",
+          "name": "Expense Report PDF with Receipt Photos",
+          "name_status": "live",
+          "photo_alt": "An illustration of an expense report page next to a receipt photo page",
+          "points": [
+            "Type the rows, or import a CSV (Date, Purpose, Amount, Payee)",
+            "JPY, USD, EUR, or GBP — one currency per report",
+            "One receipt photo per row, one PDF page per receipt",
+            "Your rows are saved on this PC, so you can resume later"
+          ],
+          "problem_heading": "The problem",
+          "problem_text": "At month end, the expenses sit in a spreadsheet and the receipt photos sit in a folder, and the report means joining them by hand — matching each photo to its row, printing, and adding the total once more.",
+          "screen_alt": "The app in English showing four sample expense rows and a total, with one receipt photo attached",
+          "screen_heading": "The real app screen",
+          "screen_text": "The real screen in English, with made-up sample expenses for a sample studio. Four rows come to $190.69 in total, and one receipt photo is attached. The screen starts in Japanese when Windows is set to Japanese, and in English otherwise; you can switch at the top.",
+          "seo_description": "Put a month of expenses and receipt photos into one expense report PDF — type the rows or import a CSV, and attach one photo per row. Everything stays on your PC.",
+          "seo_title_suffix": "Make an expense report PDF with receipt photos",
+          "steps": [
+            {
+              "text": "Add rows by hand — date (YYYY-MM-DD), purpose, amount, and who you paid — or import a CSV with the headings Date, Purpose, Amount, Payee, adding to the current rows or replacing them.",
+              "title": "Enter the expenses"
+            },
+            {
+              "text": "Choose JPEG, PNG or WebP photos and attach one per row. Rows without a photo say so in the PDF. The original images are not changed.",
+              "title": "Attach the receipt photos"
+            },
+            {
+              "text": "Pick A4 or Letter and save: the report pages come first, then one page per receipt photo. Your rows, name, currency, and paper are saved on this PC, so you can close the app and carry on later — the photos are not saved, so choose them again when you resume.",
+              "title": "Save the PDF"
+            }
+          ],
+          "steps_heading": "Three simple steps"
+        }
+      }
     }
   ],
   "base_url": "https://momokuomomo-crypto.github.io/mokuo-apps",

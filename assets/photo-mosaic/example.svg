@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example photo with two areas covered</title><desc id="desc">An illustration of a simple photo — sky, hills and a person — where the person's face is covered by a mosaic of squares and a sign is covered by a soft blur.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="230" y="40" width="500" height="470" fill="#ffffff" stroke="#c8ccd2"/>
+<rect x="250" y="60" width="460" height="430" fill="#bcd7ea"/>
+<polygon points="250,490 430,300 560,420 640,340 710,420 710,490" fill="#8fae8b"/>
+<circle cx="330" cy="130" r="30" fill="#f2d38a"/>
+<rect x="560" y="330" width="110" height="70" fill="#d8d2c4" stroke="#9aa2ac"/>
+<g fill="#7a828c">
+<rect x="575" y="350" width="80" height="10" rx="5"/>
+<rect x="575" y="370" width="60" height="10" rx="5"/>
+</g>
+<rect x="560" y="330" width="110" height="70" fill="#cfd6dd" opacity="0.75"/>
+<circle cx="455" cy="270" r="34" fill="#e8c39a"/>
+<path d="M410 490 v-90 a45 45 0 0 1 90 0 v90 z" fill="#5b7fa6"/>
+<g>
+<rect x="421" y="236" width="17" height="17" fill="#8d99a6"/>
+<rect x="438" y="236" width="17" height="17" fill="#c3ccd4"/>
+<rect x="455" y="236" width="17" height="17" fill="#a7b2bd"/>
+<rect x="472" y="236" width="17" height="17" fill="#79868f"/>
+<rect x="421" y="253" width="17" height="17" fill="#b9c3cc"/>
+<rect x="438" y="253" width="17" height="17" fill="#75828c"/>
+<rect x="455" y="253" width="17" height="17" fill="#9fb0ac"/>
+<rect x="472" y="253" width="17" height="17" fill="#ccd4da"/>
+<rect x="421" y="270" width="17" height="17" fill="#6e7c87"/>
+<rect x="438" y="270" width="17" height="17" fill="#aeb9c2"/>
+<rect x="455" y="270" width="17" height="17" fill="#87939d"/>
+<rect x="472" y="270" width="17" height="17" fill="#bcc6cd"/>
+<rect x="421" y="287" width="17" height="17" fill="#c9d1d8"/>
+<rect x="438" y="287" width="17" height="17" fill="#93a1ab"/>
+<rect x="455" y="287" width="17" height="17" fill="#7c8a94"/>
+<rect x="472" y="287" width="17" height="17" fill="#a3aeb6"/>
+</g>
+<g fill="#7a828c" font-family="sans-serif" font-size="17">
+<text x="480" y="562" text-anchor="middle">the areas you mark are replaced — not just covered (illustration)</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example catalog page with four products</title><desc id="desc">An illustration of one catalog page holding four products in a two-by-two grid, each with a photo placeholder, a name bar and a price bar.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="280" y="40" width="400" height="490" fill="#ffffff" stroke="#c8ccd2"/>
+<rect x="310" y="65" width="180" height="14" rx="7" fill="#7a5c3e"/>
+<g>
+<rect x="310" y="100" width="160" height="180" fill="none" stroke="#d8d2c8"/>
+<rect x="325" y="115" width="130" height="95" fill="#dfe7ee"/>
+<rect x="325" y="225" width="110" height="12" rx="6" fill="#9aa2ac"/>
+<rect x="325" y="248" width="60" height="12" rx="6" fill="#b9c0c7"/>
+<rect x="490" y="100" width="160" height="180" fill="none" stroke="#d8d2c8"/>
+<rect x="505" y="115" width="130" height="95" fill="#e6ddcb"/>
+<rect x="505" y="225" width="95" height="12" rx="6" fill="#9aa2ac"/>
+<rect x="505" y="248" width="60" height="12" rx="6" fill="#b9c0c7"/>
+<rect x="310" y="300" width="160" height="180" fill="none" stroke="#d8d2c8"/>
+<rect x="325" y="315" width="130" height="95" fill="#dde8dc"/>
+<rect x="325" y="425" width="120" height="12" rx="6" fill="#9aa2ac"/>
+<rect x="325" y="448" width="60" height="12" rx="6" fill="#b9c0c7"/>
+<rect x="490" y="300" width="160" height="180" fill="none" stroke="#d8d2c8"/>
+<rect x="505" y="315" width="130" height="95" fill="#eee3e3"/>
+<rect x="505" y="425" width="85" height="12" rx="6" fill="#9aa2ac"/>
+<rect x="505" y="448" width="60" height="12" rx="6" fill="#b9c0c7"/>
+</g>
+<g fill="#7a828c" font-family="sans-serif" font-size="17">
+<text x="480" y="572" text-anchor="middle">one page per category, four products on a page (illustration)</text>
+</g>
+</svg>

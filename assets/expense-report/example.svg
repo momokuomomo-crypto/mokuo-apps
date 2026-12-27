@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Example expense report and receipt page</title><desc id="desc">An illustration of two pages side by side: an expense report table with rows and a total, and one receipt photo page.</desc>
+<rect width="960" height="600" fill="#e8ebee"/>
+<rect x="120" y="50" width="340" height="460" fill="#ffffff" stroke="#c8ccd2"/>
+<rect x="145" y="75" width="170" height="15" rx="7" fill="#2e7d6b"/>
+<g fill="#9aa2ac">
+<rect x="145" y="120" width="290" height="11" rx="5"/>
+<rect x="145" y="155" width="290" height="11" rx="5"/>
+<rect x="145" y="190" width="290" height="11" rx="5"/>
+<rect x="145" y="225" width="290" height="11" rx="5"/>
+<rect x="145" y="260" width="290" height="11" rx="5"/>
+</g>
+<rect x="145" y="300" width="290" height="2" fill="#c8ccd2"/>
+<rect x="300" y="320" width="135" height="14" rx="7" fill="#5f6b76"/>
+<rect x="500" y="50" width="340" height="460" fill="#ffffff" stroke="#c8ccd2"/>
+<rect x="545" y="90" width="250" height="330" fill="#f4f1e8" stroke="#d8d2c4"/>
+<g fill="#a9a294">
+<rect x="575" y="125" width="190" height="11" rx="5"/>
+<rect x="575" y="160" width="190" height="11" rx="5"/>
+<rect x="575" y="195" width="140" height="11" rx="5"/>
+<rect x="575" y="250" width="190" height="11" rx="5"/>
+<rect x="575" y="285" width="160" height="11" rx="5"/>
+<rect x="575" y="340" width="110" height="13" rx="6"/>
+</g>
+<g fill="#7a828c" font-family="sans-serif" font-size="17">
+<text x="480" y="562" text-anchor="middle">the report pages plus one page per receipt photo (illustration)</text>
+</g>
+</svg>
