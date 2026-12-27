@@ -179,10 +179,25 @@ def main():
         "User-agent: *\nAllow: /\n" + (f"Sitemap: {absolute('sitemap.xml')}\n" if BASE else ""),
         encoding="utf-8")
     if BASE:
-        items = "".join(f"<url><loc>{e(absolute(u))}</loc></url>" for u in urls)
+        # Group URLs by page (path after the language prefix) so each
+        # sitemap entry can name its other-language versions as alternates.
+        by_page = {}
+        for u in urls:
+            lang, _, rest = u.partition("/")
+            by_page.setdefault(rest, {})[lang] = u
+        items = ""
+        for u in urls:
+            lang, _, rest = u.partition("/")
+            links = "".join(
+                f'<xhtml:link rel="alternate" hreflang="{e(code)}" '
+                f'href="{e(absolute(other))}"/>'
+                for code, other in sorted(by_page[rest].items())
+            )
+            items += f"<url><loc>{e(absolute(u))}</loc>{links}</url>"
         (ROOT / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">'
             f"{items}</urlset>\n", encoding="utf-8")
     elif (ROOT / "sitemap.xml").exists():
         (ROOT / "sitemap.xml").unlink()

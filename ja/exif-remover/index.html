@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写真の位置情報・EXIF一括削除 — JPEG写真のGPS・EXIFを取り除く | mokuo apps</title>
+<meta name="description" content="JPEG写真の位置情報（GPS）・撮影日時・カメラ情報などのEXIFを、まとめて取り除きます。ファイルはPCの中だけで処理し、元のファイルは変更しません。">
+<meta property="og:title" content="写真の位置情報・EXIF一括削除 — JPEG写真のGPS・EXIFを取り除く | mokuo apps">
+<meta property="og:description" content="JPEG写真の位置情報（GPS）・撮影日時・カメラ情報などのEXIFを、まとめて取り除きます。ファイルはPCの中だけで処理し、元のファイルは変更しません。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mokuo apps">
+<link rel="canonical" href="https://momokuomomo-crypto.github.io/mokuo-apps/ja/exif-remover/">
+<meta property="og:url" content="https://momokuomomo-crypto.github.io/mokuo-apps/ja/exif-remover/">
+<link rel="alternate" hreflang="en" href="https://momokuomomo-crypto.github.io/mokuo-apps/en/exif-remover/">
+<link rel="alternate" hreflang="ja" href="https://momokuomomo-crypto.github.io/mokuo-apps/ja/exif-remover/">
+<meta property="og:image" content="https://momokuomomo-crypto.github.io/mokuo-apps/assets/exif-remover/screenshot-ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#content">本文へ移動</a>
+<header><div class="wrap nav">
+<a class="brand" href="../../ja/">mokuo apps</a>
+<nav aria-label="ホーム"><a href="../../ja/#apps">アプリ一覧</a><a href="../../en/exif-remover/" lang="en">English</a></nav>
+</div></header>
+<main id="content">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Windows向け・JPEG写真用</p>
+<p class="product-name">写真の位置情報・EXIF一括削除</p>
+<h1>写真を送る前に、位置情報を取り除く。</h1><p class="lead">JPEG写真の中に何が記録されているかを確認して、EXIFやXMPの入ったAPP1部分を取り除いた新しいコピーを保存します。ファイルは外部に送信されません。</p>
+<a class="button" href="https://apps.microsoft.com/detail/9P17DMGV43GN?cid=web_exif-remover">Microsoft Storeで入手</a><p class="note">現在の価格と無料試用の有無は、Microsoft Storeのページでご確認ください。</p>
+<ul class="points"><li>ボタン1つで一覧をまとめて処理</li><li>オフラインでも、PCの中だけで動作</li><li>一度に最大100ファイルまで</li><li>元のファイルは変更されません</li></ul>
+</div></div>
+<section><div class="wrap narrow"><h2>こんな困りごと</h2><p>写真は見た目が普通でも、ファイルの中に撮影した場所・日時・使ったカメラの情報が入っていることがあります。ファイルの中にあるだけでは公開されませんが、そのファイルをSNSやフリマアプリ、他の人に送ると、思った以上に見られてしまうかもしれません。</p></div></section>
+<section class="soft"><div class="wrap"><h2>他の人に見えるもの — と、このアプリが取り除くもの</h2>
+<p class="muted narrow">ここが大事なところです。写真のデータそのものは再圧縮されません。変わるのは、新しいコピーの中のAPP1部分（EXIF・XMP）です。</p>
+<div class="compare">
+<div class="panel before"><h3>使う前 — 他の人に見えるかもしれない情報</h3>
+<img class="compare-photo" src="../../assets/exif-remover/example-photo.svg" alt="同じ架空の山の写真" width="960" height="600">
+<ul class="status-list"><li><span>位置情報（GPS）</span><strong class="found">記録あり</strong></li><li><span>撮影日時</span><strong class="found">記録あり</strong></li><li><span>カメラ情報</span><strong class="found">記録あり</strong></li></ul></div>
+<div class="panel after"><h3>使った後 — このアプリで取り除いた状態</h3>
+<img class="compare-photo" src="../../assets/exif-remover/example-photo.svg" alt="同じ架空の山の写真" width="960" height="600">
+<ul class="status-list"><li><span>位置情報（GPS）</span><strong class="removed">取り除き済み</strong></li><li><span>撮影日時</span><strong class="removed">取り除き済み</strong></li><li><span>カメラ情報</span><strong class="removed">取り除き済み</strong></li></ul></div>
+</div><p class="note">架空の詳細を使った例です。元のファイルは変更されず、結果は別のコピーとして保存されます。APP1以外の場所に書かれた情報は残ることがあります（下の制限をご覧ください）。</p></div></section>
+<section><div class="wrap"><h2>3つの手順</h2><ol class="steps"><li><h3>JPEGを入れる</h3><p>写真をドラッグ＆ドロップするか、クリックして選びます。最大100ファイル、1ファイル50MBまで。</p></li><li><h3>記録内容を確認する</h3><p>位置情報の有無と、撮影日時・カメラ情報があればそれを表示します。</p></li><li><h3>ボタン1つで保存</h3><p>「EXIFを取り除いてすべて保存」を押すと一覧全体の処理が始まります。新しいコピーの名前には「_EXIF削除済み」が付きます。</p></li></ol></div></section>
+<section class="soft"><div class="wrap"><h2>実際のアプリ画面</h2>
+<p class="muted narrow">実際の最初の画面です。JPEGファイルをここにドラッグ＆ドロップします。</p>
+<div class="media"><img src="../../assets/exif-remover/screenshot-ja.png" alt="JPEGファイルをドラッグ＆ドロップするよう案内する、アプリの開始画面" width="1366" height="768"></div>
+</div></section>
+<section><div class="wrap narrow"><div class="limits"><h2>先に知っておいてほしい制限</h2><ul><li>対応形式はJPEG（.jpg / .jpeg）のみです。PNGなど他の形式は対象外です。</li><li>取り除くのはAPP1部分（EXIF / XMP）です。コメント部分やメーカー独自の領域など、別の場所に書かれた情報は残ることがあります。</li><li>写真の向きがEXIFに記録されていた場合、取り除いた後に回転して見えることがあります。</li><li>看板やランドマーク、顔など、写真そのものに写っているものはそのまま見えます。</li><li>すべての情報が取り除かれることや、送り先のルールに合うことを保証するものではありません。</li></ul></div></div></section>
+<section class="cta soft"><div class="wrap"><h2>入手方法</h2>
+<ol><li>下のボタンからMicrosoft Storeのページを開きます。</li><li>ページに表示される現在の価格と、無料試用の有無を確認します。</li><li>Microsoft Storeからインストールして、Windowsのスタートメニューから開きます。</li></ol><a class="button" href="https://apps.microsoft.com/detail/9P17DMGV43GN?cid=web_exif-remover">Microsoft Storeで入手</a><p class="note">現在の価格と無料試用の有無は、Microsoft Storeのページでご確認ください。</p></div></section>
+</main>
+<footer><div class="wrap"><strong>mokuo apps</strong> — 日々のファイル作業のための、小さなWindowsツール。</div></footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>イベント受付 チェックイン — CSV名簿で回す1画面の受付 | mokuo apps</title>
+<meta name="description" content="イベントの受付を1画面で回します。名簿CSVを読み込み、コードで受付し、来場者と未着者を書き出せます。すべてPCの中だけ — アカウント不要・通信なし。">
+<meta property="og:title" content="イベント受付 チェックイン — CSV名簿で回す1画面の受付 | mokuo apps">
+<meta property="og:description" content="イベントの受付を1画面で回します。名簿CSVを読み込み、コードで受付し、来場者と未着者を書き出せます。すべてPCの中だけ — アカウント不要・通信なし。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="mokuo apps">
+<link rel="canonical" href="https://momokuomomo-crypto.github.io/mokuo-apps/ja/event-checkin/">
+<meta property="og:url" content="https://momokuomomo-crypto.github.io/mokuo-apps/ja/event-checkin/">
+<link rel="alternate" hreflang="en" href="https://momokuomomo-crypto.github.io/mokuo-apps/en/event-checkin/">
+<link rel="alternate" hreflang="ja" href="https://momokuomomo-crypto.github.io/mokuo-apps/ja/event-checkin/">
+<meta property="og:image" content="https://momokuomomo-crypto.github.io/mokuo-apps/assets/event-checkin/screenshot-ja.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#content">本文へ移動</a>
+<header><div class="wrap nav">
+<a class="brand" href="../../ja/">mokuo apps</a>
+<nav aria-label="ホーム"><a href="../../ja/#apps">アプリ一覧</a><a href="../../en/event-checkin/" lang="en">English</a></nav>
+</div></header>
+<main id="content">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Windows向け・イベント受付用</p>
+<p class="product-name">イベント受付 チェックイン</p>
+<h1>受付を回す、1画面。</h1><p class="lead">セミナー・交流会・学校や地域のイベント向けです。名簿CSVを読み込み、来場者が来たら受付コードを入力します。緑＝受付しました、黄＝すでに受付済み、赤＝名簿にありません。上の数字（来場・全体・未着・当日追加・来場率）はずっと画面に出ています。</p>
+<a class="button" href="https://apps.microsoft.com/detail/9P82S4TBWR10?cid=web_event-checkin">Microsoft Storeで入手</a><p class="note">現在の価格と無料試用の有無は、Microsoft Storeのページでご確認ください。</p>
+<ul class="points"><li>1画面：来場・全体・未着・当日追加・来場率が常時表示</li><li>同じコードが複数人にある場合は自動で受付せず、本人が選んでから受付</li><li>名簿にない方は、その場で当日追加できます</li><li>後で、来場者と未着者のCSVを書き出せます</li></ul>
+</div></div>
+<section><div class="wrap narrow"><h2>こんな困りごと</h2><p>紙の名簿は、列ができるまでは大丈夫です。200人の中から1人の名前を探して印を付け、後で誰が来て誰が来なかったかを数える。コードが重なっていたり、名前が読めなかったりすると、列が止まります。</p></div></section>
+<section class="soft"><div class="wrap"><h2>使うと何が変わるか</h2>
+<p class="muted narrow">紙の一覧が、一目で答える受付になります。受付のたびに時刻つきで記録され、自動で保存されるので、アプリを閉じても失われません。</p>
+<div class="compare">
+<div class="panel before"><h3>使う前 — 紙の名簿</h3>
+<img class="compare-photo" src="../../assets/event-checkin/example.svg" alt="来場した人にチェックの付いた受付一覧のイラスト" width="960" height="600">
+<ul class="status-list"><li><span>来場者を探す</span><strong class="found">紙の一覧を目で探す</strong></li><li><span>誰が来たか</span><strong class="found">後で手で数える</strong></li><li><span>2人が使う同じコード</span><strong class="found">受付で推測</strong></li><li><span>イベントの後</span><strong class="found">紙の印</strong></li></ul></div>
+<div class="panel after"><h3>使った後 — このアプリで</h3>
+<img class="compare-photo" src="../../assets/event-checkin/example.svg" alt="来場した人にチェックの付いた受付一覧のイラスト" width="960" height="600">
+<ul class="status-list"><li><span>来場者を探す</span><strong class="removed">コードを入力、または名前・所属で検索</strong></li><li><span>誰が来たか</span><strong class="removed">画面に常時表示</strong></li><li><span>2人が使う同じコード</span><strong class="removed">本人を選ぶまで誰も受付されません</strong></li><li><span>イベントの後</span><strong class="removed">来場者と未着者のCSVファイル</strong></li></ul></div>
+</div><p class="note">絵は受付画面のイラストです。下の実際の画面写真の名前と数字は、架空の例です。</p></div></section>
+<section><div class="wrap"><h2>3つの手順</h2><ol class="steps"><li><h3>名簿CSVを読み込む</h3><p>UTF-8／Shift_JIS。コードと氏名の列は自動で見つかり（自分で選ぶこともできます）、コードの先頭の0はそのまま保たれます。コードや氏名が空の行は飛ばして報告します。</p></li><li><h3>受付する</h3><p>コードを入力してEnter、または名前・所属・コードで検索してボタンを使います。緑・黄・赤が画面いっぱいに表示されるので、来場者にも結果が見えます。間違いは取り消せます。</p></li><li><h3>一覧を書き出す</h3><p>来場者CSVと未着者CSVを保存します。既存ファイルは上書きされません。終わったら画面のボタンで名簿と記録を消せます。</p></li></ol></div></section>
+<section class="soft"><div class="wrap"><h2>実際のアプリ画面</h2>
+<p class="muted narrow">実際の画面です。架空の40人分の名簿で、7人が受付済みです。一覧の上の黄色い注意は、2人が同じコードを使っていることを示しています。その場合は自動では受付されません。</p>
+<div class="media"><img src="../../assets/event-checkin/screenshot-ja.png" alt="サンプルの名簿と受付済みの来場者を表示するアプリ画面" width="1366" height="768"></div>
+</div></section>
+<section><div class="wrap narrow"><div class="limits"><h2>先に知っておいてほしい制限</h2><ul><li>1台のPCで1つのイベントを扱います。複数台の同期、クラウド保存、アカウントはありません。</li><li>決済・チケット販売、メール送信、カメラでのQR／バーコード読取、QRコード発行、本人確認は含まれません。</li><li>CSVはカンマ区切りのみです。セミコロン区切りには対応せず、表計算ファイルは直接開けません。先にCSVで保存してください。</li><li>USBスキャナーはキーボード入力型に限ります。実機のスキャナーでの動作確認は行っていません。</li><li>名簿と記録はこのPCの中だけにあり、どこにも送信されません。終わったら画面の赤いボタンで消してください。</li></ul></div></div></section>
+<section class="cta soft"><div class="wrap"><h2>入手方法</h2>
+<ol><li>下のボタンからMicrosoft Storeのページを開きます。</li><li>ページに表示される現在の価格と、無料試用の有無を確認します。</li><li>Microsoft Storeからインストールして、Windowsのスタートメニューから開きます。</li></ol><a class="button" href="https://apps.microsoft.com/detail/9P82S4TBWR10?cid=web_event-checkin">Microsoft Storeで入手</a><p class="note">現在の価格と無料試用の有無は、Microsoft Storeのページでご確認ください。</p></div></section>
+</main>
+<footer><div class="wrap"><strong>mokuo apps</strong> — 日々のファイル作業のための、小さなWindowsツール。</div></footer>
+</body>
+</html>
